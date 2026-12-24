@@ -1,61 +1,32 @@
 
-name: General Store Business App
+name: General Store
 version: 1.0.0
-
-description: >
-  A modern, premium, responsive general store
-  business application.
+platform: android
+output: apk
 
 build:
-  type: web
-  framework: html-css-js
-  entry: index.html
+  type: android-app
+  source: index.html
+  wrapper: capacitor
 
-design:
-  theme: premium
-  layout: responsive
-  colors:
-    primary: "#171923"
-    secondary: "#635BFF"
-    background: "#F7F8FC"
-    accent: "#00C896"
-  style:
-    - modern
-    - glassmorphism
-    - clean typography
-    - smooth animations
-    - premium product cards
+android:
+  package_name: com.generalstore.app
+  app_name: General Store
+  min_sdk: 23
+  target_sdk: 35
 
 features:
-  - responsive mobile and desktop layout
-  - product listing
-  - product images
-  - product search
-  - product categories
-  - add to cart
-  - remove from cart
-  - quantity management
-  - automatic total calculation
-  - checkout interface
-  - order summary
-  - cart item counter
-  - local storage persistence
+  - product_catalog
+  - shopping_cart
+  - checkout
+  - product_search
+  - order_management
+  - responsive_design
 
-navigation:
-  - Home
-  - Products
-  - Categories
-  - Cart
-
-quality:
-  optimized_performance: true
-  accessible_ui: true
-  clean_code: true
-  no_broken_buttons: true
-  mobile_first: true
+permissions:
+  - INTERNET
 
 output:
-  - index.html
-  - responsive_css
-  - functional_javascript
+  format: apk
+  build_type: debug
   
